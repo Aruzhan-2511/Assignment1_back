@@ -12,17 +12,17 @@ The objective of this assignment is to learn how to create a server using Node.j
 
 ## Step 1. Create a New Node.js Project
 
-First, I created a new project in VS Code. I used `npm init -y` to initialize the project and `npm install express` to install Express.
+First, I created a new project in VS Code. I used "npm init -y" to initialize the project and "npm install express" to install Express.
 <img width="1343" height="775" alt="step1" src="https://github.com/user-attachments/assets/da817bd2-76ae-40a0-b8f6-f3e278e8fbfd" />
 
 ## Step 2. Create an Express Server
 
-I created a `server.js` file, imported Express, and created a server that listens on port 3000. Then I used `node server.js` to start the server and checked that it was running.
+I created a server.js file, imported Express, and created a server that listens on port 3000. Then I used "node server.js" to start the server and checked that it was running.
 <img width="1340" height="777" alt="step2" src="https://github.com/user-attachments/assets/ba1fd355-3713-4fd3-9906-0476c1a082ac" />
 
 ## Step 3. Add Middleware
 
-I used `express.urlencoded()` to process form data and `express.static()` to serve static files from the public folder. The weight and height values are received using `req.body`.
+I used express.urlencoded() to process form data and express.static() to serve static files from the public folder. The weight and height values are received using req.body.
 <img width="1335" height="305" alt="step3" src="https://github.com/user-attachments/assets/71dd2b75-24c9-445e-a7c3-d4466d640e97" />
 
 ## Step 4. Create the BMI Calculator Endpoint
